@@ -29,7 +29,7 @@ We have divided all the roles into scenes and everyone of us made the illustrati
 
 
 - Project Files :
-Attached in the Repository  & drive link All the scenes of illustrator and after effects and adobe premiere
+ drive link All the scenes of illustrator and after effects and adobe premiere
 https://drive.google.com/drive/folders/1hEzKpipiI6oJ-aNqu2-dRrwA7S2LPfCU
 
 
