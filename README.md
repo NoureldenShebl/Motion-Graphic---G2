@@ -35,5 +35,5 @@ https://drive.google.com/drive/folders/1hEzKpipiI6oJ-aNqu2-dRrwA7S2LPfCU
 
 
 Final Project :
-https://drive.google.com/drive/folders/1hEzKpipiI6oJ-aNqu2-dRrwA7S2LPfCU
+https://drive.google.com/file/d/11C9VQa8DSmdVPKvARu7CeQuBeYEqocLj/view?usp=drive_link
 
