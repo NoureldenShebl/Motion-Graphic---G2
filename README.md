@@ -25,7 +25,7 @@ We have divided all the roles into scenes and everyone of us made the illustrati
 - KPIs
 
 
-- Instructor : Eng / Ali abdulrasul
+- Instructor : Eng / Ali Abdelrasoul
 
 
 - Project Files :
